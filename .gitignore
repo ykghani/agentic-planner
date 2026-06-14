@@ -1,0 +1,11 @@
+# Personal state files — fill these in locally, never commit them
+.env
+preferences.md
+plans/this_weekend.md
+plans/upcoming.md
+plans/skeleton.md
+budget.md
+
+# System
+.webui_secret_key
+.DS_Store
